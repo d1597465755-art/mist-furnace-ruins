@@ -1,0 +1,23 @@
+{
+  "method": "Built-in image_gen; original game assets; no official game art copied",
+  "records": [
+    {
+      "file": "scenes.png",
+      "prompt": "Game background atlas for an ORIGINAL 2D fantasy card roguelike. Exactly TWO columns and THREE rows, six equal rectangular panels, clean regular grid. Each panel is a complete wide SIDE-VIEW battle stage, no text, no people, no monsters, no UI, no cards. The six panels read left to right top to bottom: 1 misty teal woodland gateway with stone path and arch; 2 amber autumn forest with tangled roots and warm lanterns; 3 sheltered travelling merchant market under blue canvas, shelves and lanterns; 4 moonlit violet ruined stone hall with broken pillars; 5 quiet campfire beside a bridge at dusk with distant mountain silhouettes; 6 red-orange ancient furnace chamber with chains and glowing heart-like machinery. IMPORTANT STYLE: playful hand-drawn stylized fantasy like a polished indie deckbuilding game, chunky expressive outlines, simple geometric painted shapes, broad flat color areas, limited palette, restrained brush textures, strong readable silhouettes. NOT realistic, NOT detailed engraved metal, NOT photoreal, NOT 3D rendering. Each stage has a continuous walkable floor along the lower quarter, open space for hero at left and enemy at right, less busy center. Cohesive cartoon art direction across all six. No captions, no gutters, no border.",
+      "transparent_background": false,
+      "generated_path": "原始本机文件路径已省略 / exec-7b387254-9ea5-4837-bb6b-b77560de5981.png"
+    },
+    {
+      "file": "characters.png",
+      "prompt": "Transparent sprite atlas for an ORIGINAL hand-drawn fantasy card roguelike, exactly TWO columns and THREE rows of equal SQUARE cells. One fully contained sprite in each cell, all full bodies visible with 12 percent empty alpha margin. Reading order: top-left a stocky masked shield knight facing right, simple bronze helmet, red-orange scarf, large simple shield and sword; top-right a green-hooded alchemist facing right with expressive face, potion belt and a crooked staff; middle-left a hunched green ridge hound facing left, large snout and expressive amber eyes, claws and mossy fur; middle-right a distinct lumbering moss guardian facing left, rounded stone body, tiny glowing eyes and foliage on shoulders; bottom-left an imposing animated furnace-heart enemy facing left, a dark iron shell floating around a bright orange heart with simple limbs; bottom-right a small cosy burning campfire with two logs. STYLE: genuinely stylized cartoon game art like a hand-painted indie deckbuilding roguelike: thick slightly imperfect dark outlines, expressive simplified proportions and faces, 2 or 3 cel-shaded color tones per material, big clear shapes, light painted texture. NOT realistic anatomy, NOT ornate engraving, NOT photo, NOT 3D, NOT photobashing, NOT pixel art. Cohesive muted teal and warm orange palette, readable from a distance. Every sprite stays strictly inside its own quarter/cell, no overlap, no backgrounds, no labels, no text, no shadows outside the silhouette. Transparent background with true alpha.",
+      "transparent_background": true,
+      "generated_path": "原始本机文件路径已省略 / exec-db92c6b3-4525-4678-989d-071d0138fcda.png"
+    },
+    {
+      "file": "card-art.png",
+      "prompt": "A perfectly regular THREE column by FOUR row atlas of twelve fantasy card illustration tiles. No text, no numbers, no frames, no gutters. Each square tile has one clear centered cartoon item/action with simplified painted shapes, strong chunky dark outlines and two-tone cel shading, playful dark fantasy hand-drawn indie deckbuilder art. Not realistic, not ornate, not 3D, not pixel art. Reading order: 1 sword hitting a rock with bright sparks; 2 sturdy bronze round shield; 3 shield bash impact burst; 4 a small stone fortress beneath a protective bubble; 5 quick red dagger slash; 6 a wide orange sword sweep; 7 green poison needle; 8 a curling teal smoke cloud; 9 green poison flask; 10 glass alchemist distillation apparatus with condensed drops; 11 mushrooms releasing glowing spores; 12 healing dew on a leaf. Broad flat color backgrounds in warm ochre, desaturated teal or dark blue, bold readable symbolic composition, gentle paper texture, coherent style across all tiles. These are actual game assets to crop into cards, not a screenshot or complete cards.",
+      "transparent_background": false,
+      "generated_path": "原始本机文件路径已省略 / exec-b72e041f-3be5-4970-be15-a9895021de03.png"
+    }
+  ]
+}

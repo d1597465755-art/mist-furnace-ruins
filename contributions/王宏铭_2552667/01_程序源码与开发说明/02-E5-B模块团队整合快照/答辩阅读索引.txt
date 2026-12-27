@@ -1,0 +1,39 @@
+E5 后期整合版 B 模块源码阅读索引
+依据 EmberPath-B-20261227-193228.zip 的实际内容。原有22个文件已原样提取。
+这是B模块交付包，依赖完整工程的 Game.hpp、World 定义、Records.hpp、AdventureBattle.hpp、联机头文件、测试头文件及Cocos引擎等，不能单独构建。文件内包含后续团队集成内容，个人贡献仍以实际分工为准。
+
+一、地图设计
+src/RouteMap.hpp 第5行 RouteMap 继承 World。chosen 从历史路径获取已选择节点，location 获取当前位置。
+第9行 status 对23个节点判断状态。先检查已经经过的楼层，再根据 next 得出下一步并沿 trails 传播可达性，标记已错过和未来节点。World 的实际数据定义未随包提供，需要完整工程核对。
+src/View.hpp 第583行 routeMap 绘制十层路线。利用三次贝塞尔公式将道路曲线分成20小段，根据经过、可选、错过等状态选择颜色、虚实和节点标记。
+地点按钮附带 Command::Route、地点编号及有效标志。点击后交给流程逻辑校验和切换。
+可以展示对勾、菱形、加号、叉号四种视觉状态，以及后续可达性如何随路径改变。
+
+二、卡面和拖动交互
+src/View.hpp 第332行 card 构建卡面。新增九张卡通过文件名前缀匹配素材；静态新卡使用完整牌面PNG，手牌使用独立插画加动态费用和选中状态。普通、精英、首领卡使用不同标记。
+第114行 basePose 计算手牌横坐标、纵坐标、角度与比例；手牌多时缩小间距。
+第120行 inside 将鼠标坐标转换到卡牌自身坐标系，抵消旋转、缩放后判断矩形范围。
+第127行 handHit 逆序检查卡牌，优先识别上层。
+第378行 fan 根据卡牌姿态绘制手牌并处理抽牌动画、悬停和拖牌表现。
+Classes/EmberScene.cpp 第34行 init 注册鼠标、触摸和键盘事件。
+src/View.hpp 第1354行 pointerDown 记录卡牌和战斗版本；第1365行 pointerMove 在移动距离超过8时识别拖动；第1409行 pointerUp 根据落点、目标、手牌编号与版本校验操作。单机有效操作通过 game.playChecked 进入战斗逻辑，成功后更新显示。无效操作退回。
+联机分支调用接口即可，详细协议由其他模块负责。
+
+三、场景及画面
+src/View.hpp 第65行 groundedBox 根据脚底坐标、角色高度和图片比例计算站位。
+第99行 sceneFor 根据 World 的当前节点选取主题。
+第323行 battleBackground 实现旧图集背景分区绘制，具体新地点背景选择可看第650行 compose，由当前状态选择绘制内容。
+Classes/AppDelegate.cpp 第8行初始化窗口、设计分辨率、资源与可写目录。
+Classes/EmberScene.cpp 第133行 redraw 和第252行 update 负责画面刷新与动画推进。
+Classes/CocosPainter.hpp 第80行 paint 将绘制指令变成 Cocos 节点，复用背景和卡面缓存。第57行 capture 使用 RenderTexture；E5版本使用双倍缓存分辨率。
+Classes/AdvancedEffects.hpp、CombatEffects.hpp、RoleEffects.hpp：战斗效果的显示。Classes/Finale.hpp：通关过场画面。它们属于表现功能，作者贡献须依据实际团队提交。
+src/Theme.hpp：主题配色。src/Sound.hpp：音效定义。src/Impact.hpp：攻击表现数据。
+
+四、无尽模式和战斗核心的接口
+src/EndlessView.inl 只有遗物展示、庆祝效果、排行榜、删牌界面等表现功能；src/View.hpp 的 routeMap 显示轮次、敌人属性增长百分比。
+此包没有 Battle.cpp、Battle.hpp、Game.hpp、AdventureBattle.hpp 和无尽成长结算的完整实现。不能用界面显示的百分比作为实际数值计算代码。
+需另取A模块或完整E5源码，才能独立整理战斗核心和无尽模式逻辑。
+
+五、答辩阅读顺序
+RouteMap.hpp -> View.hpp 的 routeMap -> card/basePose/inside -> Session 的 pointerDown/Move/Up -> EmberScene.cpp -> CocosPainter.hpp
+重点解释数据结构、有向路径、事件回调、坐标变换、游戏阶段、画面缓存以及与战斗接口的配合。

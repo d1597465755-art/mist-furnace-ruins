@@ -1,0 +1,24 @@
+{
+  "engine": "Cocos2d-x 3.17.2",
+  "compiler": "MSVC 19.51 x86 / C++17 application",
+  "bundled_sdk_source_build": true,
+  "ctest": "8 of 8 passed",
+  "engine_scene_test": {
+    "engine": "Cocos2d-x 3.17.2",
+    "checks": 25,
+    "render_refreshes": 42,
+    "refresh_median_ms": 2.4967,
+    "refresh_p95_ms": 60.6811,
+    "card_cache_faces": 6,
+    "audio_device_initialized": true,
+    "test_audio_suppressed": true,
+    "menu_map_battle_drag_save_settings_reward_history": true
+  },
+  "user_confirmed_startup": true,
+  "native_mouse_start_button": true,
+  "external_mouse_drag_test": false,
+  "network_implemented": false,
+  "same_battle_core_as_v9": true,
+  "exe_sha256": "cdb73b4657ee3838433f4eaebac436ca0cd980164423dd4ef138ae6437a0215f",
+  "runtime_zip_extracted_chinese_path_test": true
+}
