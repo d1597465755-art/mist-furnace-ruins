@@ -1,0 +1,14 @@
+build-msvc*/
+Run/UserData/
+test-build/
+*.log
+build/
+cmake-build-*/
+UserData/
+.DS_Store
+.vs/
+__pycache__/
+*.pyc
+*.user
+
+build-lan-check/

@@ -1,0 +1,27 @@
+余烬行者 · E5 无尽余烬版（音效 + 局域网直连统一版 8BED77B7）核验报告
+生成时间：2026-12-27
+
+一、原两版差异诊断结论
+1. Windows 版目录（EmberPath-E5-Audio-LAN）：
+   - 主程序版本：8BED77B7（3,088,896 字节）
+   - 功能状态：同时包含 ① Windows/Wine 16 位单/双声道 PCM WAV 音频解码器（AudioDecoderWav）修复；② Windows 非阻塞 connect 未完成前过早设置 TCP_NODELAY 导致的 10022 直连报错修复（6 处补丁共 90 字节）。
+2. 原 Mac 版目录（EmberPath-E5-LAN-Mac-6F334A68）：
+   - 主程序版本：6F334A68（3,074,560 字节）
+   - 缺失原因：虽然包内 Resources/assets/sfx/（33 个音效 WAV）与 Resources/assets/music/（finale.wav、finale-fast.wav 两首通关配乐 WAV）及 OpenAL32.dll 均已存在，但封装的主程序仍是未合入 AudioDecoderWav 解码器之前的旧版 EXE，导致在 Mac 上无法解码任何 WAV 音效与通关配乐，且与 Windows 8BED77B7 主程序二进制不一致。
+
+二、本次统一补齐与重新封装核验结果
+• 双端主程序完全统一：Mac 与 Windows 均使用同一份 EmberPathCocos.exe（SHA-256: 8bed77b78abeea7085325584ed4313090957bcdd69dd3d0b2d5e614476dcd468）。
+• 双端文件逐字节一致：Finder 标准解压（ditto -x -k）实测，两端共用的 155 个游戏程序、DLL、音效配乐与美术资源 155/155 逐字节 SHA-256 完全一致（Mac 包另附 Wine 软件渲染所需的 opengl32.dll 与 libgallium_wgl.dll）。
+• Mac 音乐与音效实测通过：在 Apple Silicon (M4) + 内置 Wine 11.0 (CoreAudio) 环境下运行 EMBER_AUDIO_PROBE=1 实测，音频设备初始化成功（device=1），33 个界面/战斗音效与 2 首第十层通关配乐（finale.wav、finale-fast.wav）共 35 个音频全部预加载与播放完成（playback finished）。
+  （注：游戏原版设计为主菜单无循环背景音乐；打开/关闭面板有点击声，战斗中有全套职业出牌与受击音效，第十层击败熔炉心播放通关过场音乐。）
+• macOS 应用签名与权限校验通过：Universal Binary 启动器 LaunchE5（x86_64 + arm64）与 codesign --verify --strict 严格签名校验通过。
+
+三、成品文件与 SHA-256 校验值
+1. Mac 直接运行应用：
+   Mac直接运行/余烬行者·E5 音效直连 8BED77B7.app
+2. Mac 分发/归档压缩包（252,784,769 字节）：
+   余烬行者-E5音效直连-Mac-8BED77B7.zip
+   SHA-256: fea4f6fce4ca96e02f7f7e8ce16f3ca8d185196ffb5246387afdaed81b00a228
+3. Windows 分发/提交压缩包（47,552,291 字节）：
+   余烬行者-E5音效直连-Windows-8BED77B7.zip
+   SHA-256: 62b4b32696f02cac5ce9d2c322127f6cd1805203981739ec1586eedf087de5d1

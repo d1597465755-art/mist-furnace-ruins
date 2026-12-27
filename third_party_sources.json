@@ -1,0 +1,46 @@
+{
+  "downloads": [
+    {
+      "name": "engine",
+      "url": "https://codeload.github.com/cocos2d/cocos2d-x/zip/refs/tags/cocos2d-x-3.17.2",
+      "sha256": "2c5029040877578aaf25d4f622f767003bcad9aa39f181e08d136ee596f6854d",
+      "bytes": 80970056
+    },
+    {
+      "name": "external",
+      "url": "https://codeload.github.com/cocos2d/cocos2d-x-3rd-party-libs-bin/zip/refs/tags/v3-deps-158",
+      "sha256": "d591197016ff6f16fb8fff07b13bc7cb381efbe9a177ea9a0c4089c303139757",
+      "bytes": 141265589
+    }
+  ],
+  "engine": "Cocos2d-x 3.17.2",
+  "dependency_version": "v3-deps-158",
+  "engine_patch": "Replace legacy PUBLIC PCH source with CMake target_precompile_headers PRIVATE; no gameplay code change",
+  "msvc2012_runtime_source": "https://download.microsoft.com/download/1/6/B/16B06F60-3B20-4FF2-B699-5E9B7962F9AE/VSU_4/vcredist_x86.exe",
+  "runtime_dlls": {
+    "concrt140.dll": "63de7cc3187265b1b1871b84a11b8a91d8f249018dcfb34e910bf3eb2a193d11",
+    "glew32.dll": "1ea8aedc46418e08aeabcb91c16fb4a0ab669924dd0a6071d143f13cd932a022",
+    "iconv.dll": "6cd69191469bf13f0cea70837bac9b1e7871c116f5f6f18bef5a6a9575c020c9",
+    "libcrypto-1_1.dll": "d57b97e188783c5d886d0923f395cce53a98acef34f1e420790d655b51ee4ed4",
+    "libcurl.dll": "06a7c985a09a4ccd7ae423a644fd00c5e282504b5f711daed678c0485d50a14f",
+    "libmpg123.dll": "8b70c69abc622941099393f9fdc63911e84ae5782f27945decc1c739a8543d17",
+    "libogg.dll": "f94d7a034195263284a1e493b83e71191d7057095fe7ead1de0ceaffc626c81b",
+    "libssl-1_1.dll": "a3040f0b6675fa280494dd5ea7e4b9e91652e371f6b743b5005e55dbf2a21fd5",
+    "libvorbis.dll": "2c28ebd863078a15653ec8e2f83e2dab2bec1ea18e6c8095d23b0ac48fb86497",
+    "libvorbisfile.dll": "4b018893c312f4bf28a1441f8558ae2386ed4f9657d50bbe95cd091aae15b9d3",
+    "msvcp140.dll": "f0cda2a0cf1fe6fbbf579b9098462329d3aaa7513a207af2e0f33b01456e388a",
+    "msvcp140_1.dll": "b08edd7954ae9954d24eb344a8b0116a980c60179ff1b92d5219639e21028cc2",
+    "msvcp140_2.dll": "5e3c52721f03d5f546d64dfdfa38302b1fc3eb79dc44a1ec7a3af69abb9653fe",
+    "msvcp140_atomic_wait.dll": "e1142584f337b9b650d6d888652cb24f7b16a7dd93476840a050047bb00f0463",
+    "msvcp140_codecvt_ids.dll": "d4874db10c63990323696984eb2e2e799d952a1846437924c92153065b7259e4",
+    "msvcr110.dll": "b30160e759115e24425b9bcdf606ef6ebce4657487525ede7f1ac40b90ff7e49",
+    "OpenAL32.dll": "623e9bb8434b8791f7b021971a622d4dfbf3941c1cc3995bb21d539ebcda0fb5",
+    "sqlite3.dll": "34057639b01413314a1b67c56c5d81e2aaa965f4eef1b9e11f2aa2261a628a0b",
+    "uv.dll": "40cdbc029afb3a4026a1aadbebde6d1e8f97153034d23d8277dd6256e4955a0e",
+    "vccorlib140.dll": "d50aab1e201dfb268d6010d4c3b5bf7a3fb8dd1f38296135b43c9e29821e5586",
+    "vcruntime140.dll": "2fa6efc053203460a23d3a25158f227d895d2dadc63acc1a372da97c3a4281c3",
+    "vcruntime140_threads.dll": "7c372b0547fb45abd06e4bbdf5475cc99c3a915c998ef7e5c263de4762944e3b",
+    "websockets.dll": "62dd91fdf3e18cabaeebb80203918bd5f84d9443e8d547185f0ba4bc29f1270b",
+    "zlib1.dll": "91ec6085e862e1eedc254bf88efecd4fa67f486216ab3b1473915d15462e71bb"
+  }
+}
