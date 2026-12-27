@@ -1,0 +1,13 @@
+{
+  "engine": "Cocos2d-x 3.17.2",
+  "compiler": "MSVC x86 / C++17",
+  "source_build": "success",
+  "ctest": "13/13 passed",
+  "transport_ctest": "2/2 passed; each 8 loopback trials",
+  "rebuilt_audio": "35/35 WAV preloads and test playback completion",
+  "final_runtime_sha256": "8bed77b78abeea7085325584ed4313090957bcdd69dd3d0b2d5e614476dcd468",
+  "rebuilt_exe_sha256": "ebc187df7603a1e36b4fae7143a4ddb8ea43e750cd4b9b32b8c60f1ab5dcaed7",
+  "original_named_runtime_preserved": true,
+  "actual_two_distinct_devices_final_runtime": "not verified in this integration",
+  "historical_animation_probe": "attack did not land in original audio fix and binary merged runtime"
+}

@@ -1,0 +1,1 @@
+本轮验证见 docs/构建与测试记录.txt 和 verification.json。历史V10记录见 docs/原交付_验证记录.txt。
