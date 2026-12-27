@@ -1,0 +1,46 @@
+﻿E5 音效与联机合并试验版
+
+基于音效修复版 EXE，将 LAN 修正版相对于原 E5 的六处二进制补丁迁移至对应位置（90 个变化字节）。两份运行包的 DLL 和资源原本完全一致。
+
+使用：两端解压本包并使用同一新版 EXE，依照 00-双人直连说明手动输入房主地址。
+
+本地验证：正常启动，35个WAV预加载通过，测试剑击音播放完成。自动场景检查运行到攻击动画时报告 attack did not land，未修改的音效修复版对照测试也报告同样错误。未进行双机联机实测。正式交付建议拿到A/B/C完整源码后重新构建。
+
+音频检测记录：
+device=1
+ok assets/sfx/pick.wav
+ok assets/sfx/click.wav
+ok assets/sfx/draw.wav
+ok assets/sfx/return.wav
+ok assets/sfx/slash.wav
+ok assets/sfx/poison.wav
+ok assets/sfx/block.wav
+ok assets/sfx/hit.wav
+ok assets/sfx/turn.wav
+ok assets/sfx/win.wav
+ok assets/sfx/lose.wav
+ok assets/sfx/preview.wav
+ok assets/sfx/cleanse.wav
+ok assets/sfx/heavy.wav
+ok assets/sfx/shatter.wav
+ok assets/sfx/greatsword.wav
+ok assets/sfx/flask.wav
+ok assets/sfx/bubble.wav
+ok assets/sfx/bulwark.wav
+ok assets/sfx/forge.wav
+ok assets/sfx/dash.wav
+ok assets/sfx/cleave.wav
+ok assets/sfx/brew.wav
+ok assets/sfx/pierce.wav
+ok assets/sfx/shatterstrike.wav
+ok assets/sfx/sporerain.wav
+ok assets/sfx/needle.wav
+ok assets/sfx/extract.wav
+ok assets/sfx/ignite.wav
+ok assets/sfx/twin.wav
+ok assets/sfx/discovery.wav
+ok assets/sfx/catalyze.wav
+ok assets/sfx/record.wav
+ok assets/music/finale.wav
+ok assets/music/finale-fast.wav
+playback finished

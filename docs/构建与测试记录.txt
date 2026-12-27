@@ -1,0 +1,98 @@
+本次团队整合工程构建与实测记录
+
+原最终EXE SHA256：8bed77b78abeea7085325584ed4313090957bcdd69dd3d0b2d5e614476dcd468
+从整合源代码重新构建的EXE SHA256：ebc187df7603a1e36b4fae7143a4ddb8ea43e750cd4b9b32b8c60f1ab5dcaed7
+
+MSVC x86 / C++17 / Cocos2d-x 3.17.2 / CMake Ninja Release
+
+全项目构建及CTest：
+Test project [本机用户目录]/Documents/Codex/2026-11-01/f/outputs/ember_path_final_submit/build-msvc
+      Start  1: battle_core_rules
+ 1/13 Test  #1: battle_core_rules ................   Passed    0.09 sec
+      Start  2: battle_v9_extensions
+ 2/13 Test  #2: battle_v9_extensions .............   Passed    0.07 sec
+      Start  3: original_tests
+ 3/13 Test  #3: original_tests ...................   Passed    0.07 sec
+      Start  4: integration
+ 4/13 Test  #4: integration ......................   Passed   10.53 sec
+      Start  5: presentation
+ 5/13 Test  #5: presentation .....................   Passed    0.13 sec
+      Start  6: multi_enemy
+ 6/13 Test  #6: multi_enemy ......................   Passed    1.49 sec
+      Start  7: layout
+ 7/13 Test  #7: layout ...........................   Passed    0.15 sec
+      Start  8: audio
+ 8/13 Test  #8: audio ............................   Passed    0.51 sec
+      Start  9: route_map
+ 9/13 Test  #9: route_map ........................   Passed    0.84 sec
+      Start 10: content
+10/13 Test #10: content ..........................   Passed    0.21 sec
+      Start 11: coop
+11/13 Test #11: coop .............................   Passed    3.22 sec
+      Start 12: endless
+12/13 Test #12: endless ..........................   Passed    0.09 sec
+      Start 13: coop_tests
+13/13 Test #13: coop_tests .......................   Passed    0.54 sec
+
+100% tests passed, 0 tests failed out of 13
+
+Total Test time (real) =  18.62 sec
+Built: [本机用户目录]/Documents\Codex\2026-11-01\f\outputs\ember_path_final_submit\build-msvc\bin\EmberPathCocos\EmberPathCocos.exe
+
+两种联机TCP传输额外检查：
+Test project [本机用户目录]/Documents/Codex/2026-11-01/f/outputs/ember_path_final_submit/build-lan-check
+    Start 1: arena_tcp
+1/2 Test #1: arena_tcp ........................   Passed    0.50 sec
+    Start 2: expedition_tcp
+2/2 Test #2: expedition_tcp ...................   Passed    0.45 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   1.07 sec
+
+竞技场、双人远征分别8次本机回环连接通过，包括连接未完成时排队、多个消息帧按序收发。
+
+源码构建版音频实测：
+device=1
+ok assets/sfx/click.wav
+ok assets/sfx/pick.wav
+ok assets/sfx/return.wav
+ok assets/sfx/block.wav
+ok assets/sfx/draw.wav
+ok assets/sfx/slash.wav
+ok assets/sfx/hit.wav
+ok assets/sfx/turn.wav
+ok assets/sfx/win.wav
+ok assets/sfx/lose.wav
+ok assets/sfx/poison.wav
+ok assets/sfx/shatter.wav
+ok assets/sfx/cleanse.wav
+ok assets/sfx/heavy.wav
+ok assets/sfx/preview.wav
+ok assets/sfx/greatsword.wav
+ok assets/sfx/bubble.wav
+ok assets/sfx/flask.wav
+ok assets/sfx/bulwark.wav
+ok assets/sfx/brew.wav
+ok assets/sfx/dash.wav
+ok assets/sfx/forge.wav
+ok assets/sfx/cleave.wav
+ok assets/sfx/shatterstrike.wav
+ok assets/sfx/pierce.wav
+ok assets/sfx/sporerain.wav
+ok assets/sfx/needle.wav
+ok assets/sfx/catalyze.wav
+ok assets/sfx/twin.wav
+ok assets/sfx/ignite.wav
+ok assets/sfx/extract.wav
+ok assets/sfx/discovery.wav
+ok assets/sfx/record.wav
+ok assets/music/finale.wav
+ok assets/music/finale-fast.wav
+playback finished
+
+原运行版音效检查通过，历史运行时自动动画检查在原音效版与合并版均报告 attack did not land。
+
+双机局域网合作实测（团队确认）
+据团队确认，最终运行版双机局域网合作测试通过。房主创建房间，队员加入，双方准备后进入同一场战斗，轮流出牌并完成战斗。
+本次结果由项目组确认，单独记录于此。上文的 CTest 和 TCP 回环结果来自自动化测试。

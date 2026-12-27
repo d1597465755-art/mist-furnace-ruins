@@ -1,0 +1,49 @@
+{
+  "origin": "Original procedural synthesis by this project; no external recordings",
+  "format": "PCM16 mono 22050 Hz",
+  "generator": "tools/generate_sfx.py",
+  "seed": 7107,
+  "files": [
+    "block.wav",
+    "cleanse.wav",
+    "click.wav",
+    "draw.wav",
+    "hit.wav",
+    "lose.wav",
+    "pick.wav",
+    "poison.wav",
+    "preview.wav",
+    "return.wav",
+    "slash.wav",
+    "turn.wav",
+    "win.wav"
+  ],
+  "role_effects": {
+    "generator": "scripts/generate_role_sfx.py",
+    "seed": 7461,
+    "files": [
+      "greatsword.wav",
+      "flask.wav",
+      "bulwark.wav",
+      "bubble.wav",
+      "forge.wav",
+      "brew.wav"
+    ]
+  },
+  "advanced_effects": {
+    "generator": "scripts/generate_role_sfx.py",
+    "seed": 7461,
+    "files": [
+      "dash.wav",
+      "cleave.wav",
+      "pierce.wav",
+      "shatterstrike.wav",
+      "sporerain.wav",
+      "needle.wav",
+      "extract.wav",
+      "ignite.wav",
+      "catalyze.wav",
+      "twin.wav"
+    ]
+  }
+}

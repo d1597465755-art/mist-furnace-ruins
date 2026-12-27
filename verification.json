@@ -8,6 +8,8 @@
   "final_runtime_sha256": "8bed77b78abeea7085325584ed4313090957bcdd69dd3d0b2d5e614476dcd468",
   "rebuilt_exe_sha256": "ebc187df7603a1e36b4fae7143a4ddb8ea43e750cd4b9b32b8c60f1ab5dcaed7",
   "original_named_runtime_preserved": true,
-  "actual_two_distinct_devices_final_runtime": "not verified in this integration",
+  "actual_two_distinct_devices_final_runtime": "passed (team confirmed)",
+  "two_device_test_scope": "LAN room creation, join, both players ready, one cooperative battle completed",
+  "two_device_test_record": "docs/构建与测试记录.txt",
   "historical_animation_probe": "attack did not land in original audio fix and binary merged runtime"
 }

@@ -1,0 +1,9 @@
+Cocos2d-x 3.17.2: https://github.com/cocos2d/cocos2d-x/tree/cocos2d-x-3.17.2
+Engine license: MIT, copyright retained in third_party/cocos2d-x and licenses/.
+Official dependencies: https://github.com/cocos2d/cocos2d-x-3rd-party-libs-bin/tree/v3-deps-158
+Each dependency retains its own copyright and licensing notices in the supplied SDK.
+Windows runtime files include official Cocos prebuilt codec/OpenAL dependencies and Microsoft redistributable runtime DLLs.
+Microsoft VC 2012 runtime source: https://www.microsoft.com/en-us/download/details.aspx?id=30679
+MSVC 2026 runtime files were copied from Visual Studio's VC/Redist/MSVC x86/Microsoft.VC145.CRT directory.
+No installer was run; runtime DLLs are application-local. These files remain third-party software, not team-authored code.
+Original game artwork/audio provenance remains in Resources/assets and 素材与参考来源.txt.

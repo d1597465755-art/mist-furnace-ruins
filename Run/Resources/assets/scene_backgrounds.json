@@ -1,0 +1,159 @@
+{
+  "width": 1280,
+  "height": 800,
+  "scenes": [
+    {
+      "id": "02-01",
+      "floor": 2,
+      "slot": 1,
+      "mapSvgId": "spot-2-1",
+      "name": "狩猎小径",
+      "type": "普通战",
+      "path": "backgrounds/02-01_hunting_trail.png"
+    },
+    {
+      "id": "02-02",
+      "floor": 2,
+      "slot": 2,
+      "mapSvgId": "spot-2-2",
+      "name": "旅人古道",
+      "type": "事件",
+      "path": "backgrounds/02-02_travellers_road.png"
+    },
+    {
+      "id": "03-01",
+      "floor": 3,
+      "slot": 1,
+      "mapSvgId": "spot-3-1",
+      "name": "裂岭兽王",
+      "type": "精英",
+      "path": "backgrounds/03-01_ridge_beast.png"
+    },
+    {
+      "id": "04-01",
+      "floor": 4,
+      "slot": 1,
+      "mapSvgId": "spot-4-1",
+      "name": "旧驿商店",
+      "type": "商店",
+      "path": "backgrounds/04-01_old_post_shop.png"
+    },
+    {
+      "id": "04-02",
+      "floor": 4,
+      "slot": 2,
+      "mapSvgId": "spot-4-2",
+      "name": "旧驿营火",
+      "type": "营火",
+      "path": "backgrounds/04-02_old_post_camp.png"
+    },
+    {
+      "id": "04-03",
+      "floor": 4,
+      "slot": 3,
+      "mapSvgId": "spot-4-3",
+      "name": "驿站守卫",
+      "type": "普通战",
+      "path": "backgrounds/04-03_post_garrison.png"
+    },
+    {
+      "id": "05-01",
+      "floor": 5,
+      "slot": 1,
+      "mapSvgId": "spot-5-1",
+      "name": "苔关统领",
+      "type": "区域首领",
+      "path": "backgrounds/05-01_moss_gate.png"
+    },
+    {
+      "id": "06-02",
+      "floor": 6,
+      "slot": 2,
+      "mapSvgId": "spot-6-2",
+      "name": "断桥守卫",
+      "type": "精英",
+      "path": "backgrounds/06-02_bridge_garrison.png"
+    },
+    {
+      "id": "06-03",
+      "floor": 6,
+      "slot": 3,
+      "mapSvgId": "spot-6-3",
+      "name": "桥畔补给",
+      "type": "事件",
+      "path": "backgrounds/06-03_river_supplies.png"
+    },
+    {
+      "id": "07-01",
+      "floor": 7,
+      "slot": 1,
+      "mapSvgId": "spot-7-1",
+      "name": "废弃工坊",
+      "type": "普通战",
+      "path": "backgrounds/07-01_abandoned_workshop.png"
+    },
+    {
+      "id": "07-02",
+      "floor": 7,
+      "slot": 2,
+      "mapSvgId": "spot-7-2",
+      "name": "断桥横渡",
+      "type": "普通战",
+      "path": "backgrounds/07-02_broken_crossing.png"
+    },
+    {
+      "id": "07-03",
+      "floor": 7,
+      "slot": 3,
+      "mapSvgId": "spot-7-3",
+      "name": "工坊营火",
+      "type": "营火",
+      "path": "backgrounds/07-03_workshop_camp.png"
+    },
+    {
+      "id": "08-01",
+      "floor": 8,
+      "slot": 1,
+      "mapSvgId": "spot-8-1",
+      "name": "军需商店",
+      "type": "商店",
+      "path": "backgrounds/08-01_quartermaster_shop.png"
+    },
+    {
+      "id": "08-02",
+      "floor": 8,
+      "slot": 2,
+      "mapSvgId": "spot-8-2",
+      "name": "熔炉卫长",
+      "type": "精英",
+      "path": "backgrounds/08-02_furnace_warden.png"
+    },
+    {
+      "id": "08-03",
+      "floor": 8,
+      "slot": 3,
+      "mapSvgId": "spot-8-3",
+      "name": "外环巡卫",
+      "type": "普通战",
+      "path": "backgrounds/08-03_outer_patrol.png"
+    },
+    {
+      "id": "09-01",
+      "floor": 9,
+      "slot": 1,
+      "mapSvgId": "spot-9-1",
+      "name": "炉前营火",
+      "type": "营火",
+      "path": "backgrounds/09-01_furnace_camp.png"
+    },
+    {
+      "id": "09-02",
+      "floor": 9,
+      "slot": 2,
+      "mapSvgId": "spot-9-2",
+      "name": "炉前整备台",
+      "type": "整备台",
+      "path": "backgrounds/09-02_pre_furnace_forge.png"
+    }
+  ]
+}

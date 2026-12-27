@@ -1,0 +1,53 @@
+V9修改记录
+新增八张卡牌与雾药师天赋、扩展奖励与商店、说明遗物结算顺序；设置移除试听入口。
+新牌插画复用项目原有生成图集，未新增外部图片、音频或第三方游戏代码。
+音效资源和V8逐字节一致，删除的是设置入口。
+本轮核心规则已有改动，下面旧版比较记录仅描述当时版本；队友原件仍保留于teammate_original/。
+
+V8更新
+路线节点、分支道路及位置标记为本项目原生代码绘制，不引入新的外部素材。
+中毒/驱散声音均由tools/generate_sfx.py原创合成，没有使用第三方录音。
+13个WAV中，相比V7仅替换poison.wav，新增cleanse.wav；其他文件字节相同。
+地图背景沿用V7独立生成的羊皮纸背景，提示词记录仍保留于assets/v7-background-record.json。
+
+V7新增素材
+主菜单与路线背景为两次独立内置image_gen生成，已复制到assets目录随程序分发。
+完整提示词、原始生成文件位置：assets/v7-background-record.json。
+怪物特性/往事文案为本项目新写，非杀戮尖塔官方设定。
+音效由tools/generate_sfx.py原创程序合成，未使用第三方录音/歌曲；说明在assets/sfx/provenance.json。
+Cocos音频适配参考官方3.17.2 AudioEngine.h接口，未复制该库实现：
+https://github.com/cocos2d/cocos2d-x/blob/cocos2d-x-3.17.2/cocos/audio/include/AudioEngine.h
+
+以下是旧版参考记录：
+
+V6补充：本次UI材质、图标和六场景配色由独立C++矢量指令实现，定义在src/Theme.hpp与View.hpp。
+未新增下载素材、未调用图像生成来替换现有游戏图片。真实Cocos SDK仍未验收。
+
+V4沿用V3独立生成的卡通素材；本次未下载或复制第三方游戏素材。全屏布局与多目标控制由本项目C++实现。
+
+素材与参考来源 · V3
+
+本版运行时只加载以下三张新生成的图片：
+assets/scenes.png：2列3行，六个环境背景。图集由程序按当前层裁切；窗口宽高比不同时使用居中覆盖。
+assets/characters.png：2列3行透明角色图集，两名英雄、裂岭兽、苔关卫、熔炉心与营火。
+assets/card-art.png：3列4行牌面插画，与A核心12张牌顺序一致。
+图片均由本次内置 image_gen 工具生成，采用卡通手绘风格，没有复制杀戮尖塔官方角色、牌面或背景。
+完整生成提示词和原始生成文件位置保存在 assets/generation-record.json。
+素材已复制进本包，试玩时不访问外部目录或网络。
+
+本次实际查阅的界面参考
+课程PDF题目3的链接：https://slaytheweb.cards/
+其开源项目：https://github.com/oskarrough/slaytheweb
+阅读了主界面组件、splash介绍和文档，以分离标题、选牌/角色和正式游戏界面为参考。
+https://raw.githubusercontent.com/oskarrough/slaytheweb/main/src/ui/components/slay-the-web.js
+https://github.com/oskarrough/slaytheweb/blob/main/DOCUMENTATION.md
+本版仍独立使用C++ Session/View绘制，没有复制该项目JavaScript、CSS或游戏图片。
+
+沿用的基础
+A同学战斗核心、上一版的独立冒险适配与扇形牌交互。V2原参考与提示词留在 V2参考记录.txt，仅供历史追溯。
+V2参考记录中的forest.png、characters-grid.png等是旧版素材，本包不再加载它们。
+素材绝对目录：Resources/assets/
+
+十层远征整合版
+卡面、独立插画、地图、节点与17幅新背景来自组员交付的《余烬行者_卡牌地图与17张新增背景_整合包》。组员说明注明插画与地图底图以 V10 原素材为视觉参考生成。
+程序按地图源稿的地点位置和曲线路径绘制选路状态。联机、存档适配和新卡规则由战斗核心组员借助 AI 实现并测试。

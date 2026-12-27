@@ -12,3 +12,5 @@ __pycache__/
 *.user
 
 build-lan-check/
+
+/docs/AI*/
